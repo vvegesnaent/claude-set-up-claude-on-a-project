@@ -22,6 +22,6 @@ Every line after `node_modules/` started with spaces, and git treats leading spa
 
 ## Verification
 
-- [ ] `/memory` shows `./CLAUDE.md` loaded. *(Run it, then confirm.)*
-- [ ] `/permissions` lists the allow, ask and deny rules above. *(Run it, then confirm.)*
-- [ ] "How do I run the tests here?" is answered from `CLAUDE.md` without extra explanation.
+- [x] `/memory` shows `./CLAUDE.md` loaded.
+- [x] `/permissions` lists the allow, ask and deny rules above.
+- [x] "How do I run the tests here?" is answered from `CLAUDE.md` without extra explanation.
